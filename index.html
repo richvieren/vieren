@@ -1189,11 +1189,10 @@ footer .fpages a { font-size: 11px; letter-spacing: .2em; text-transform: upperc
 footer .fpages a:hover { color: var(--t1); }
 footer > nav.fpages a { color: #fff; }
 footer > nav.fpages a:hover { color: var(--t1); }
-/* Sitemap row: Fractional Head Of Content sits in the exact centre, one group on each side */
-footer .fmain { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px 28px; align-items: center; width: 100%; }
-footer .fmain .fside-l { justify-content: flex-end; }
-footer .fmain .fside-r { justify-content: flex-start; }
-@media (max-width: 1400px) { footer .fmain { grid-template-columns: 1fr; } footer .fmain .fside-l, footer .fmain .fside-r { justify-content: center; } }
+/* Sitemap row: the three groups sit side by side and the whole row is centred on the page. The groups have 4, 1 and 3 links, so pinning the middle one to the centre pushed the row left (measured 2026-12-03: 124px at 1440px wide) */
+footer .fmain { display: flex; justify-content: center; align-items: center; gap: 12px 28px; width: 100%; }
+footer .fmain .fside-l, footer .fmain .fside-r { justify-content: center; }
+@media (max-width: 1400px) { footer .fmain { flex-direction: column; } }
 footer .flogo { font-family: 'Podium', sans-serif; font-weight: 900; font-size: 16px; color: #fff; letter-spacing: .02em; text-transform: uppercase; }
 
 /* ══ VIDEO OVERLAY ══ */
